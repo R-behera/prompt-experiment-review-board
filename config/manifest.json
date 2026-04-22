@@ -1,0 +1,70 @@
+{
+  "slug": "prompt-experiment-review-board",
+  "title": "Prompt Experiment Review Board",
+  "industry": "llm evaluation",
+  "problem": "LLM teams need a structured review surface for prompt experiments, reproducibility, and candidate promotion.",
+  "audience": "llm evaluation",
+  "upstream": "microsoft/PromptWizard",
+  "upstream_url": "https://github.com/microsoft/PromptWizard",
+  "upstream_description": "Task-Aware Agent-driven Prompt Optimization Framework",
+  "upstream_stars": 3836,
+  "upstream_updated_at": "2026-04-22T07:52:53Z",
+  "theme": {
+    "bg": "#10070a",
+    "surface": "#1b1116",
+    "ink": "#fff2ec",
+    "muted": "#c7a49b",
+    "accent": "#ff8b61",
+    "accent2": "#ffd166"
+  },
+  "scene": "glass-atlas",
+  "kpis": [
+    {
+      "label": "Upstream maturity",
+      "value": "3836",
+      "note": "GitHub stars on the source project"
+    },
+    {
+      "label": "Open issue signals",
+      "value": "3",
+      "note": "Sampled open issues informing this derivative"
+    },
+    {
+      "label": "Open PR signals",
+      "value": "3",
+      "note": "Sampled pull requests informing likely improvements"
+    }
+  ],
+  "signals": [
+    {
+      "name": "Operator fit",
+      "status": "strong",
+      "detail": "LLM teams need a structured review surface for prompt experiments, reproducibility, and candidate promotion."
+    },
+    {
+      "name": "Source maturity",
+      "status": "strong",
+      "detail": "Task-Aware Agent-driven Prompt Optimization Framework"
+    },
+    {
+      "name": "Delivery posture",
+      "status": "ready",
+      "detail": "FastAPI app, Docker, CI, and GitHub Pages landing page generated"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Source review",
+      "body": "This repo is based on a live upstream with current issue and pull request activity, not a stale example."
+    },
+    {
+      "title": "Meaningful workflow",
+      "body": "The interface is framed around a real operator and decision point rather than a generic model demo."
+    },
+    {
+      "title": "Production path",
+      "body": "Containerization, CI, smoke tests, and GitHub Pages support are included from the start."
+    }
+  ],
+  "pages_url": "https://r-behera.github.io/prompt-experiment-review-board/"
+}

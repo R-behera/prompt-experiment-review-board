@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "Task-Aware Agent-driven Prompt Optimization Framework",
+    "nameWithOwner": "microsoft/PromptWizard",
+    "stargazerCount": 3836,
+    "updatedAt": "2026-04-22T07:52:53Z",
+    "url": "https://github.com/microsoft/PromptWizard"
+  },
+  "issues": [
+    {
+      "number": 57,
+      "title": "If more than one answer generated it doesn't count them",
+      "url": "https://github.com/microsoft/PromptWizard/issues/57"
+    },
+    {
+      "number": 56,
+      "title": "No Reproducability",
+      "url": "https://github.com/microsoft/PromptWizard/issues/56"
+    },
+    {
+      "number": 51,
+      "title": "Custom LLM issues / Error encountered using OpenAI key",
+      "url": "https://github.com/microsoft/PromptWizard/issues/51"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 55,
+      "title": "Bump llama-index from 0.11.10 to 0.13.0",
+      "url": "https://github.com/microsoft/PromptWizard/pull/55"
+    },
+    {
+      "number": 54,
+      "title": "Bump llama-index-core from 0.11.10 to 0.13.0",
+      "url": "https://github.com/microsoft/PromptWizard/pull/54"
+    },
+    {
+      "number": 52,
+      "title": "UI Layer to the PromptWizard",
+      "url": "https://github.com/microsoft/PromptWizard/pull/52"
+    }
+  ]
+}
